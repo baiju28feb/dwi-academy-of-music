@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dwi Academy of Music</title>
+<meta name="description" content="Guitar, piano, vocals and drums classes for all ages in Hatigaon, Guwahati. Your first class is free.">
+<link rel="icon" href="../shared/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{color-scheme:dark;--wine:#25040d;--red:#b3132c;--bulb:#ffd98c}
+body{background:var(--wine);color:#fff;font:400 18px/1.55 Mukta,system-ui,sans-serif}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1}
+.btn{background:var(--bulb);color:#25040d;border-radius:6px}.btn:hover{background:#ffe7b5}
+#top{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(90% 70% at 50% 40%,#5a0f20,#25040d 80%)}
+#top::before{content:"";position:absolute;inset:71% 0 0;background:repeating-linear-gradient(90deg,#0000 0 118px,#0006 118px 120px),linear-gradient(#7a4326,#38190e)}
+.set{position:absolute;inset:0;width:100%;height:100%}
+.dim{filter:brightness(.36) saturate(.7)}
+.lit{-webkit-mask:radial-gradient(circle var(--sr,230px) at var(--x,50%) var(--y,60%),#000 72%,#0000);mask:radial-gradient(circle var(--sr,230px) at var(--x,50%) var(--y,60%),#000 72%,#0000);background:radial-gradient(circle var(--sr,230px) at var(--x,50%) var(--y,60%),#ffe9b84d,#ffe9b81f 70%,#0000 71%)}
+.set [data-i]{cursor:pointer}.set svg{overflow:visible}.set .wave{display:none}
+.beam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.half{position:absolute;top:0;bottom:0;width:51%;z-index:4;pointer-events:none;background:linear-gradient(#0000 60%,#0008),repeating-linear-gradient(90deg,#54061a 0,#8c0e24 24px,#cf2a40 44px,#a01229 62px,#54061a 92px);animation:open 2.6s cubic-bezier(.6,0,.2,1) .7s both}
+.half::after{content:"";position:absolute;inset:auto 0 0;height:22px;background:repeating-linear-gradient(90deg,#c98a2c 0 5px,#ffd98c 5px 9px)}
+.half.l{left:0;transform-origin:0 0}.half.r{right:0;transform-origin:100% 0}
+@keyframes open{from{transform:none}to{transform:scaleX(.13)}}
+.val{position:absolute;top:0;left:0;width:100%;height:96px;z-index:5;pointer-events:none}
+header{position:absolute;z-index:6;top:0;left:0;right:0;display:flex;align-items:center;gap:26px;padding:14px clamp(18px,4vw,56px)}
+.logo{display:flex;gap:10px;align-items:center;margin-right:auto;font-weight:700;font-size:19px;line-height:1.05;text-decoration:none}
+.logo i{width:38px;height:40px;background:#fff;-webkit-mask:url(../shared/logo-mark.svg) center/contain no-repeat;mask:url(../shared/logo-mark.svg) center/contain no-repeat}
+nav a{padding:10px 0;margin-left:26px;text-decoration:none;font-weight:600}
+.say{position:absolute;z-index:3;left:0;right:0;top:clamp(110px,15vh,150px);text-align:center;padding:0 24px;pointer-events:none}
+h1{font-size:clamp(46px,8vw,118px);text-shadow:0 4px 30px #25040d}
+.say p{margin-top:12px;font-size:20px}
+.pick{position:absolute;z-index:6;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:6px;background:#25040de6;border-radius:10px}
+.pick button{min-height:46px;padding:0 20px;border:0;border-radius:6px;background:none;color:#fff;font:600 17px Mukta,sans-serif;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--bulb);color:#25040d}
+section{padding:110px clamp(20px,5vw,64px)}
+h2{font-size:clamp(42px,6vw,80px)}
+#prog{background:var(--red)}
+[data-courses]{margin-top:52px;display:grid;gap:0;border-top:2px solid #fff}
+[data-courses] article{display:grid;grid-template-columns:1fr 1.2fr 2fr;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid #fff8}
+[data-courses] h3{font-size:46px}[data-courses] dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}[data-courses] dt{font-weight:700}
+#night .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+#night b{font:400 clamp(130px,22vw,310px)/.8 "Rozha One",serif;color:var(--bulb)}
+#night p{margin:22px 0 28px;font-size:21px;max-width:28em}
+#trial{background:#430816}
+.tick{display:grid;grid-template-columns:1fr 1.35fr;background:var(--bulb);color:#25040d;border-radius:14px;--r:6px;-webkit-mask:radial-gradient(circle 17px at 42.55% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 17px at 42.55% 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 17px at 42.55% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 17px at 42.55% 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.tick>*{padding:clamp(24px,4vw,52px)}.tick form{border-left:3px dashed #25040d66;color-scheme:light}.tick .btn{background:#25040d;color:#fff}
+.tick p{margin-top:18px;font-size:20px}.tick .sent p{font-size:17px;margin-top:0}
+#find .in{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}#find img{border-radius:10px;width:100%}#find h2{margin-bottom:34px}
+footer{padding:36px clamp(20px,5vw,64px) 90px;background:#170208}footer .in{display:flex;gap:28px;flex-wrap:wrap}footer a{padding:8px 0}
+@media(max-width:860px){nav a:not(:last-child){display:none}.pick{bottom:72px}.set{height:calc(100% - 130px)}.pick button{padding:0 14px}section{padding:76px 20px}.half{background-size:auto}[data-courses] article{grid-template-columns:1fr;gap:10px}[data-courses] dl{gap:10px}#night .in,.tick,#find .in{grid-template-columns:1fr}.tick,.tick form{-webkit-mask:none;mask:none}.tick form{border-left:0;border-top:3px dashed #25040d66}}
+@media(prefers-reduced-motion:reduce){.half{transform:scaleX(.13)}}
+</style>
+</head>
+<body>
+<div id="top">
+  <svg class="beam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bm" x2="0" y2="1"><stop stop-color="#ffe9b8" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9b8" stop-opacity=".04"/></linearGradient></defs><path id="cone" fill="url(#bm)"/></svg>
+  <div class="set dim" aria-hidden="true"></div><div class="set lit" aria-hidden="true"></div>
+  <div class="half l"></div><div class="half r"></div>
+  <svg class="val" viewBox="0 0 1200 96" preserveAspectRatio="none" aria-hidden="true"><path fill="#8c0e24" d="M0 0H1200V62Q1125 112 1050 62Q975 112 900 62Q825 112 750 62Q675 112 600 62Q525 112 450 62Q375 112 300 62Q225 112 150 62Q75 112 0 62Z"/><path fill="none" stroke="#ffd98c" stroke-width="4" d="M1200 62Q1125 112 1050 62Q975 112 900 62Q825 112 750 62Q675 112 600 62Q525 112 450 62Q375 112 300 62Q225 112 150 62Q75 112 0 62"/></svg>
+  <header><a class="logo" href="#top"><i></i><span>Dwi Academy<br>of Music</span></a><nav><a href="#prog">Classes</a><a href="#night">Recitals</a><a href="#find">Find us</a><a href="#trial">Free trial</a></nav></header>
+  <div class="say"><h1>The stage is yours</h1><p>Guitar, piano, vocals and drums classes in Guwahati</p></div>
+  <div class="pick" id="pick" role="group" aria-label="Put an instrument in the spotlight and hear it"></div>
+</div>
+<main>
+<section id="prog"><div class="in"><h2>The programme</h2><div data-courses></div></div></section>
+<section id="night"><div class="in"><b>100+</b><div><h2>Students on one stage</h2><p>That was our summer 2026 recital. The next one could have your name on the programme.</p><a class="btn" href="https://www.instagram.com/dwiacademyofmusic/">Watch on Instagram</a></div></div></section>
+<section id="trial"><div class="in tick"><div><h2>Admit one, free</h2><p>Your first class costs nothing. Fill in the ticket and we will write the message for you to send us on Instagram.</p></div><form data-trial></form></div></section>
+<section id="find"><div class="in"><img src="../shared/office-lounge.webp" width="1600" height="900" loading="lazy" alt="The academy's lounge with a grey sofa and tall plants"><div><h2>Stage door</h2><dl data-info></dl></div></div></section>
+</main>
+<footer><div class="in"><span style="margin-right:auto">Dwi Academy of Music</span><a href="https://www.instagram.com/dwiacademyofmusic/">Instagram</a><a href="#top">Back to top</a></div></footer>
+<script src="../shared/site.js"></script>
+<script src="instruments.js"></script>
+<script>
+{
+const top_=document.getElementById('top'),sets=document.querySelectorAll('.set'),cone=document.getElementById('cone'),pick=document.getElementById('pick');
+const N=['guitar','drums','vocals','piano'],C={guitar:[724,428],drums:[748,480],vocals:[707,465],piano:[728,600]};
+// x, y, scale on a 1600 x 900 stage, and on a 700 x 900 one for tall screens
+const W={guitar:[290,590,.58],drums:[665,600,.6],vocals:[985,640,.38],piano:[1262,670,.42]},T={guitar:[150,450,.4],drums:[475,450,.46],vocals:[165,735,.27],piano:[465,735,.42]};
+let P,tall,now='drums',S={};
+function layout(){tall=top_.clientWidth/top_.clientHeight<1;P=tall?T:W;const vb=tall?[700,900]:[1600,900];
+  sets.forEach(s=>s.innerHTML=`<svg width="100%" height="100%" viewBox="0 0 ${vb.join(' ')}" preserveAspectRatio="xMidYMax meet">${DEFS}${['drums','piano','guitar','vocals'].map(k=>{const [x,y,z]=P[k],[a,b]=C[k];return `<ellipse cx="${x}" cy="${y+z*(k=='guitar'?385:k=='vocals'?425:k=='piano'?200:285)}" rx="${z*(k=='vocals'?150:k=='guitar'?230:430)}" ry="${z*36}" fill="#0007"/><g data-i="${k}" transform="translate(${x} ${y}) scale(${z}) translate(${-a} ${-b})">${ART[k]}</g>`}).join('')}</svg>`);
+  aim(now)}
+function spot(x,y){const w=top_.clientWidth,h=top_.clientHeight,r=Math.min(w*.3,h*.31);top_.style.setProperty('--x',x+'px');top_.style.setProperty('--y',y+'px');top_.style.setProperty('--sr',r+'px');
+  const X=x/w*100,Y=y/h*100,R=r/w*94;cone.setAttribute('d',`M48 0H52L${X+R} ${Y}H${X-R}Z`)}
+function aim(k){now=k;const b=sets[1].querySelector(`[data-i=${k}]`).getBoundingClientRect(),t=top_.getBoundingClientRect();spot(b.x+b.width/2-t.x,b.y+b.height/2-t.y);[...pick.children].forEach(e=>e.setAttribute('aria-pressed',e.dataset.k==k))}
+const play={guitar:()=>[164.8,246.9,329.6,415.3,493.9,659.3].forEach((f,i)=>tone(f,1.8,'triangle',.22,i*.07)),
+ piano:()=>[261.6,329.6,392,523.3].forEach((f,i)=>tone(f,1.4,'sine',.3,i*.16)),
+ vocals:()=>[293.7,349.2,440].forEach((f,i)=>tone(f,.9,'sawtooth',.07,i*.3)),
+ drums:()=>[0,.5,.75].forEach(t=>{tone(130,.4,'sine',.7,t,45);tone(6200,.05,'square',.04,t+.25)})};
+pick.innerHTML=N.map(k=>`<button data-k="${k}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('');
+pick.onclick=e=>{const k=e.target.dataset.k;if(k){aim(k);play[k]()}};
+top_.addEventListener('pointermove',e=>{if(e.pointerType=='mouse'&&!e.target.closest('.pick,header')){const t=top_.getBoundingClientRect();spot(e.clientX-t.x,e.clientY-t.y)}});
+top_.addEventListener('click',e=>{const g=e.target.closest('[data-i]');if(g){aim(g.dataset.i);play[g.dataset.i]()}});
+addEventListener('resize',layout);layout();
+}
+</script>
+<script src="../shared/demo.js"></script>
+</body>
+</html>

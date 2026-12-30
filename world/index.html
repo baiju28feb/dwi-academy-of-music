@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>html,body{background:#d5effa}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><!-- Remove this line at launch so search engines can list the site -->
+<title>Dwi Academy of Music</title>
+<meta name="description" content="Fly through a miniature world of music. Guitar, piano, vocals and drums classes for all ages in Hatigaon, Guwahati. Book a free trial class.">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<!-- Elements with class="ph" are waiting for real content. See README.md. -->
+<style>
+:root,.sw-root{--sw-bg:#d5effa;--sw-ink:#07222e;--sw-ink-soft:#34525f;--sw-accent:#00b1f0;--sw-font-display:Outfit,system-ui,sans-serif;--sw-font-body:Outfit,system-ui,sans-serif}
+:root{color-scheme:light;--ink:#07222e;--sky:#00b1f0;--sun:#ffc02a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:400 18px/1.55 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+
+/* scroll-world theme */
+.sw-brand__mark{width:40px;height:42px;border-radius:0;box-shadow:none;background:url(assets/logo-mark.svg) center/contain no-repeat}
+.sw-brand__name{font-weight:600;font-size:1.12rem}
+.sw-copy__num{display:none}
+.sw-copy__eyebrow{letter-spacing:0;text-transform:none;font-size:1.05rem;font-weight:600;color:var(--ink);margin:0}
+.sw-copy__title{font-weight:800;letter-spacing:-.03em;line-height:.98;font-size:clamp(2.5rem,5.2vw,4.7rem);text-wrap:balance}
+.sw-copy__body{font-size:1.16rem;color:var(--ink);margin-top:18px}
+.sw-copy__tags li{color:var(--ink);background:#fff;border:0;font-size:.95rem}
+.sw-nav__item{font-size:.95rem;color:var(--ink);min-height:38px}
+.sw-nav__item.is-active{color:#fff;background:var(--ink)}
+.sw-btn,.sw-topcta{min-height:46px;display:inline-flex;align-items:center;font-size:1rem}
+.sw-hint{letter-spacing:0;text-transform:none;font-size:1rem;color:var(--ink)}
+.sw-route__label{display:none}
+@media(max-width:1180px){.sw-nav{display:none}}
+@media(max-width:860px){.sw-copy__title{font-size:clamp(2.1rem,9vw,3rem)}.sw-copy__body{font-size:1.04rem;margin-top:10px}.sw-copy__tags{margin-top:14px}.sw-copy__cta{margin-top:18px}.sw-hint{display:none}.sw-brand__name{font-size:1rem}.sw-copy:has(.sw-copy__tags){background:#d5effaf0;border-radius:24px;padding:20px;margin-inline:-6px}.sw-topcta{padding:8px 16px;font-size:.95rem}}
+
+/* after the flight */
+#after{position:relative;z-index:70;background:#fff}
+section{padding:112px clamp(20px,5vw,64px)}
+.in{max-width:1240px;margin:auto}
+h2,h3,p,dl,dd{margin:0}
+#after h2{font-weight:800;font-size:clamp(38px,5.2vw,68px);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+#after a{color:inherit;text-underline-offset:4px}
+.lead{font-size:20px;margin-top:18px;max-width:32em}
+.ph{border-bottom:2px dashed #07222e66}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:99px;background:var(--ink);color:#fff!important;font:600 17px Outfit,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#12394a}
+#visit{padding:0;background:#fff;display:grid;grid-template-columns:1.25fr 1fr}
+#visit img{width:100%;height:100%;min-height:560px;object-fit:cover;display:block}
+#visit>div{padding:90px clamp(20px,5vw,72px);align-self:center}
+dl.info{margin-top:32px;display:grid;gap:20px}.info dt{font-weight:600}.hours{display:grid;grid-template-columns:auto 1fr;gap:0 24px;max-width:340px}
+#rooms{padding:0;display:grid;grid-template-columns:1fr 1fr}#rooms figure{margin:0;background:var(--ink);color:#fff}#rooms img{display:block;width:100%;height:auto}#rooms figcaption{padding:16px clamp(20px,5vw,64px);font-weight:600;font-size:20px}
+#courses{background:var(--sun)}
+.cs{margin-top:48px;border-top:4px solid var(--ink)}
+.cs>div{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid #07222e55}
+.cs h3{font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1;letter-spacing:-.03em}
+.cs b{display:block;font-weight:600}
+#trial{background:var(--sky)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+form{background:#fff;border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-weight:600;font-size:16px;display:grid;gap:6px;min-width:0}
+input,select{height:52px;border:2px solid #a9bdc6;border-radius:12px;padding:0 14px;background:#fff;color:var(--ink);font:400 17px Outfit,sans-serif;width:100%}
+input:focus,select:focus{border-color:var(--ink);outline:0}
+.w,form .btn,.sent{grid-column:1/-1}.sent{background:#e2f5fd;border-radius:16px;padding:18px}.sent[hidden]{display:none}.sent .btn{margin-top:14px;width:100%}
+footer{background:var(--ink);color:#fff;padding:52px clamp(20px,5vw,64px)}
+.foot{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}.foot img{height:110px;background:#fff;border-radius:18px;padding:12px;margin-right:auto}.foot a{padding:10px 0}
+@media(max-width:900px){section{padding:80px 20px}#visit,.two,#rooms{grid-template-columns:1fr}#visit img{min-height:0;aspect-ratio:16/10}#visit>div{padding:56px 20px 72px}.two{gap:40px}.cs>div{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px}.cs h3{grid-column:1/-1}.foot img{width:auto;margin-right:100%}}
+@media(max-width:520px){form{grid-template-columns:1fr;padding:22px}}
+</style>
+</head>
+<body>
+<div id="top"></div>
+<h1 class="sr">Dwi Academy of Music, Guwahati</h1>
+<main>
+<div id="world"></div>
+<div id="after">
+  <section id="visit">
+    <img src="assets/office-lounge.webp" width="1600" height="900" loading="lazy" alt="The academy's lounge, with a grey sofa, white chairs, tall plants and a warm floor lamp">
+    <div>
+      <h2>Come and see us</h2>
+      <dl class="info">
+        <div><dt>Visit</dt><dd>19th Bylane, Lakhimi Nagar Rd, Hatigaon, Guwahati, Assam 781006<br><a href="https://www.google.com/maps/place/Dwi+Academy+Of+Music/@26.1394109,91.7858273,17z">Get directions</a></dd></div>
+        <div><dt>Call</dt><dd><a href="tel:+917259672680">072596 72680</a></dd></div>
+        <div><dt id="open">Hours</dt><dd class="hours"><span>Tue to Fri</span><span>11 AM to 8 PM</span><span>Sat and Sun</span><span>10 AM to 7 PM</span><span>Monday</span><span>Closed</span></dd></div>
+      </dl>
+    </div>
+  </section>
+  <section id="rooms" aria-label="Our classrooms">
+    <figure><img src="assets/guitar-room.webp" width="1400" height="788" loading="lazy" alt="Guitar room with acoustic and electric guitars on stands, white chairs and two amplifiers"><figcaption>Guitar room</figcaption></figure>
+    <figure><img src="assets/keys-room.webp" width="1400" height="788" loading="lazy" alt="Keyboard room with four keyboards and a digital piano beside a large window"><figcaption>Keyboard room</figcaption></figure>
+  </section>
+  <section id="courses"><div class="in">
+    <h2>Courses and teachers</h2>
+    <div class="cs" id="cs"></div>
+  </div></section>
+  <section id="trial"><div class="in two">
+    <div><h2>Your first class is free</h2><p class="lead">Tell us what you would like to play. We book trial classes through Instagram messages, or you can call us.</p></div>
+    <form id="f">
+      <label>Student’s name<input id="name" autocomplete="name" required></label>
+      <label>Age group<select id="age"><option>Child</option><option>Teenager</option><option>Adult</option></select></label>
+      <label>Instrument<select id="want"><option>Guitar</option><option>Piano</option><option>Vocals</option><option>Drums</option></select></label>
+      <label>Experience<select id="lvl"><option>Complete beginner</option><option>Some experience</option><option>Experienced</option></select></label>
+      <label class="w">Best day and time<input id="when" placeholder="Saturday morning"></label>
+      <button class="btn">Write my message</button>
+      <div class="sent" id="sent" role="status" hidden><p id="msg"></p><p id="copied" style="margin-top:10px;font-weight:600"></p><a class="btn" href="https://ig.me/m/dwiacademyofmusic" target="_blank" rel="noopener">Open Instagram to send it</a></div>
+    </form>
+  </div></section>
+  <footer><div class="foot in"><img src="assets/logo.png" alt="Dwi Academy of Music" width="193" height="110"><a href="https://www.instagram.com/dwiacademyofmusic/">Instagram</a><a href="tel:+917259672680">072596 72680</a><a href="#top">Back to top</a></div></footer>
+</div>
+</main>
+<script src="scrub-engine.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), v='assets/vid/';
+const scene=(n,o)=>({still:`${v}dive${n}.jpg`,stillMobile:`${v}dive${n}-m.jpg`,clip:`${v}dive${n}.mp4`,clipMobile:`${v}dive${n}-m.mp4`,linger:.35,...o});
+mountScrollWorld($('world'),{
+  brand:{name:'Dwi Academy of Music',href:'#top'},
+  cta:{label:'Free trial',href:'#trial'},
+  hint:'Scroll to fly in', diveScroll:1.5, connScroll:.9,
+  sections:[
+    scene(1,{id:'welcome',label:'Welcome',accent:'#00b1f0',scroll:1.7,eyebrow:'Music school in Hatigaon, Guwahati',title:'Dive into the world of music',body:'Guitar, piano, vocals and drums for all ages and levels.'}),
+    scene(2,{id:'lounge',label:'Lounge',accent:'#b98aa6',title:'Come in and get comfortable',body:'Meet the team in our lounge and book a free trial class.'}),
+    scene(3,{id:'guitar',label:'Guitar',accent:'#ffc02a',title:'Pick up a guitar',body:'Chords, picking and full songs, one string at a time.'}),
+    scene(4,{id:'piano',label:'Piano',accent:'#ff705b',title:'Sit down at the piano',body:'Both hands, reading music and pieces you will want to perform.'}),
+    scene(5,{id:'vocals',label:'Vocals',accent:'#ffa3bd',title:'Find your voice',body:'Breath, pitch and the confidence to sing in front of people.'}),
+    scene(6,{id:'drums',label:'Drums',accent:'#19addf',title:'Hold the beat',body:'Timing, grooves and fills on a full kit.'}),
+    scene(7,{id:'stage',label:'Stage',accent:'#ff705b',scroll:1.9,title:'Then take the stage',body:'Over 100 students performed at our summer 2026 recital. You could be next.',tags:['4.9 on Google','Graded exams','Student recitals'],
+      cta:{primary:{label:'Book a free trial class',href:'#trial'},secondary:{label:'Watch a recital',href:'https://www.instagram.com/dwiacademyofmusic/reel/DdJEHa3SXgv/'}}}),
+  ],
+  connectors:[1,2,3,4,5,6].map(n=>`${v}conn${n}.mp4`),
+  connectorsMobile:[1,2,3,4,5,6].map(n=>`${v}conn${n}-m.mp4`),
+});
+$('cs').innerHTML=['Guitar','Piano','Vocals','Drums'].map(c=>`<div><h3>${c}</h3>${['Teacher','Class length','Fees'].map(k=>`<p><b>${k}</b><span class="ph">To be added</span></p>`).join('')}</div>`).join('');
+
+$('f').onsubmit=async e=>{e.preventDefault();const g=i=>$(i).value.trim();
+  const m=`Hi! I would like to book a free trial class. Name: ${g('name')}. Age group: ${g('age')}. Instrument: ${g('want')}. Experience: ${g('lvl')}.${g('when')?` Best time: ${g('when')}.`:''}`;
+  $('msg').textContent=m;$('sent').hidden=false;
+  try{await navigator.clipboard.writeText(m);$('copied').textContent='Copied. Paste it into the Instagram chat.'}catch{$('copied').textContent='Select and copy the message above, then paste it into the Instagram chat.'}};
+
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const we=/Sat|Sun/.test(p.weekday),on=p.weekday!='Mon'&&+p.hour>=(we?10:11)&&+p.hour<(we?19:20);
+$('open').textContent=on?'Hours (open now)':'Hours (closed now)';
+}
+</script>
+<script src="../shared/demo.js"></script>
+</body>
+</html>

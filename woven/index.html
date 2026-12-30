@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dwi Academy of Music</title>
+<meta name="description" content="Guitar, piano, vocals and drums classes for all ages in Hatigaon, Guwahati. Your first class is free.">
+<link rel="icon" href="../shared/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{color-scheme:light;--red:#c4122f;--ink:#1d0c10;--r:0}
+body{background:#fff;color:var(--ink);font:500 18px/1.5 "Baloo Da 2",system-ui,sans-serif}
+h1,h2,h3{font-weight:800;line-height:.98;letter-spacing:-.02em}
+.cloth{background-color:#fff;background-image:repeating-linear-gradient(0deg,#0000000b 0 1px,#0000 1px 4px),repeating-linear-gradient(90deg,#00000009 0 1px,#0000 1px 4px)}
+.btn{background:var(--red);color:#fff}.btn:hover{background:#9c0b23}
+canvas{display:block;width:100%}
+#top{min-height:100svh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:28px;padding:14px clamp(18px,4vw,56px)}
+header a{font-weight:600;text-decoration:none;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:20px;line-height:1.02}.logo i{width:38px;height:40px;background:var(--ink);-webkit-mask:url(../shared/logo-mark.svg) center/contain no-repeat;mask:url(../shared/logo-mark.svg) center/contain no-repeat}
+.say{flex:1;display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;padding:28px clamp(18px,4vw,56px)}
+h1{font-size:clamp(46px,7vw,104px);color:var(--red)}
+.weave label{font-weight:700;font-size:20px;display:block}.weave .row{display:flex;margin-top:10px}
+.weave input{flex:1;height:60px;border:3px solid var(--red);border-right:0;padding:0 18px;font:600 22px "Baloo Da 2",sans-serif;background:#fff;color:var(--ink);border-radius:0}
+.weave .btn{min-height:60px}.weave p{margin-top:12px}
+#band{height:clamp(220px,34vh,330px);cursor:pointer}
+section{padding:110px clamp(20px,5vw,64px)}
+h2{font-size:clamp(40px,5.6vw,78px)}
+#classes{background:var(--red);color:#fff}
+[data-courses]{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+[data-courses] article{background:#fff;color:var(--ink)}[data-courses] article>:not(canvas){margin-inline:28px}[data-courses] h3{font-size:44px;color:var(--red);padding-top:26px}[data-courses] p{margin-top:6px;font-size:19px}[data-courses] dl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:22px 0 28px}[data-courses] dt{font-weight:700}
+[data-courses] canvas{height:72px}
+#word .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,90px);align-items:center}#word b{font-weight:800;font-size:clamp(110px,19vw,270px);line-height:1.15;color:var(--red)}#word p{font-size:21px;margin-top:18px;max-width:28em}
+.edge{height:54px}
+#trial{background:var(--ink);color:#fff}.two{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:start}.lead{font-size:20px;margin-top:18px}#trial form{background:#fff;color:var(--ink);padding:clamp(22px,3vw,40px)}
+#find .in{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(36px,6vw,80px);align-items:center}#find h2{color:var(--red);margin-bottom:30px}#find img{width:100%}
+footer{background:var(--red);color:#fff;padding:36px clamp(20px,5vw,64px) 90px}footer .in{display:flex;gap:28px;flex-wrap:wrap}footer a{padding:8px 0}
+@media(max-width:860px){header>a:not(:first-child):not(:last-child){display:none}.say,#word .in,.two,#find .in,[data-courses]{grid-template-columns:1fr}.say{align-content:center}section{padding:76px 20px}[data-courses] article>:not(canvas){margin-inline:18px}[data-courses] dl{grid-template-columns:repeat(3,auto);font-size:16px}}
+</style>
+</head>
+<body>
+<div id="top" class="cloth">
+  <canvas class="edge" data-w="Dwi"></canvas>
+  <header><a class="logo" href="#top"><i></i><span>Dwi Academy<br>of Music</span></a><a href="#classes">Classes</a><a href="#find">Find us</a><a href="#trial">Free trial</a></header>
+  <div class="say"><h1>Weave your name into a tune</h1>
+    <form class="weave" id="weave"><label for="nm">Type a name and press play</label><div class="row"><input id="nm" value="Guwahati" maxlength="14" autocomplete="off"><button class="btn">Play</button></div><p>Each letter becomes a note and a woven motif. Then come and learn to play it on guitar, piano, voice or drums.</p></form></div>
+  <canvas id="band" role="img" aria-label="Red woven pattern made from the name"></canvas>
+</div>
+<main>
+<section id="classes"><div class="in"><h2>Four threads to follow</h2><div data-courses></div></div></section>
+<section id="word" class="cloth"><div class="in"><b lang="as">সংগীত</b><div><h2>Music, made in Assam</h2><p>The patterns on this page borrow from the red and white gamosa. The music comes from our students: more than 100 of them performed at the summer 2026 recital.</p></div></div></section>
+<canvas class="edge" data-w="Music"></canvas>
+<section id="trial"><div class="in two"><div><h2>Your first class is free</h2><p class="lead">Tell us what you would like to play. We book trial classes through Instagram messages, or you can call us.</p></div><form data-trial></form></div></section>
+<section id="find" class="cloth"><div class="in"><div><h2>Find us</h2><dl data-info></dl></div><img src="../shared/guitar-room.webp" loading="lazy" width="1600" height="901" alt="Guitar room with acoustic and electric guitars on stands"></div></section>
+</main>
+<footer><div class="in"><span style="margin-right:auto">Dwi Academy of Music</span><a href="https://www.instagram.com/dwiacademyofmusic/">Instagram</a><a href="#top">Back to top</a></div></footer>
+<script src="../shared/site.js"></script>
+<script>
+{
+const RED='#c4122f',H=11, still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// A motif is an 11 x 11 grid of stitches, mirrored both ways so that it always reads as weaving.
+const motif=ch=>{let s=(ch.codePointAt(0)*2654435761)>>>0;const n=(ch.codePointAt(0)*7)%5,r=()=>(s=(s*1664525+1013904223)>>>0)/2**32,m=[];
+  for(let y=0;y<6;y++){m[y]=[];for(let x=0;x<6;x++){const d=x+y;m[y][x]=d==5||d==5+n%3+2&&n>1||d<5&&r()>.52||x==5&&y==5||(d>7&&r()>.6)}}
+  return(x,y)=>m[y>5?10-y:y][x>5?10-x:x]};
+const cells=w=>[...w].filter(c=>c.trim()).map(motif);
+function draw(cv,word,{hot=-1,upto=1e9,rev=false}={}){
+  const w=cv.clientWidth,h=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(!w)return;if(cv.width!=w*q|0||cv.height!=h*q|0){cv.width=w*q;cv.height=h*q}
+  const c=cv.getContext('2d');c.setTransform(q,0,0,q,0,0);c.clearRect(0,0,w,h);const M=cells(word);if(!M.length)return;
+  const rows=17,s=h/rows,P=13,cols=Math.ceil(w/s),off=Math.floor((cols%(P*M.length))/2)*0;
+  if(rev){c.fillStyle='#fff';c.fillRect(0,0,w,h)}
+  for(let x=0;x<cols;x++){const k=Math.floor(x/P),i=k%M.length,mx=x%P-1;if(k>upto)continue;
+    const on=i==hot;if(on){c.fillStyle='#c4122f';c.fillRect(x*s,2*s,s+.6,13*s)}
+    for(let y=0;y<rows;y++){let f=y==0||y==16||(y==1||y==15)&&x%2==0;if(y>2&&y<14)f=mx>=0&&mx<11?M[i](mx,y-3):y%2==1;
+      if(!f)continue;c.fillStyle=on&&y>1&&y<15?'#fff':RED;c.fillRect(x*s+s*.05,y*s+s*.05,s*.9,s*.9)}}}
+const $=i=>document.getElementById(i),band=$('band'),nm=$('nm');
+document.querySelectorAll('[data-courses] article').forEach(a=>{const c=document.createElement('canvas');c.dataset.w=a.querySelector('h3').textContent;a.prepend(c)});
+const all=()=>{document.querySelectorAll('canvas[data-w]').forEach(c=>draw(c,c.dataset.w));draw(band,nm.value||'Dwi')};
+const scale=[0,2,4,7,9,12,14,16];let run=0;
+const play=()=>{const w=nm.value||'Dwi',L=[...w].filter(c=>c.trim()),id=++run;
+  L.forEach((c,i)=>{const n=scale[c.toLowerCase().codePointAt(0)%8];tone(261.63*2**(n/12),1.1,'triangle',.34,i*.3);tone(130.81*2**(n/12),1.3,'sine',.16,i*.3);
+    setTimeout(()=>id==run&&draw(band,w,{hot:i}),i*300)});
+  setTimeout(()=>id==run&&draw(band,w),L.length*300+300)};
+nm.oninput=()=>{run++;draw(band,nm.value||'Dwi')};$('weave').onsubmit=e=>{e.preventDefault();play()};band.onclick=play;
+addEventListener('resize',all);all();
+if(!still){const id=++run;let k=0;const t=setInterval(()=>{if(id!=run||k>60)return clearInterval(t);draw(band,nm.value,{upto:k++})},70)}
+}
+</script>
+<script src="../shared/demo.js"></script>
+</body>
+</html>

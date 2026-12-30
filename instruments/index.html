@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>html,body{background:#19addf}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dwi Academy of Music</title>
+<meta name="description" content="Guitar, piano, vocals and drums classes for all ages and levels in Hatigaon, Guwahati. Book a free trial class.">
+<link rel="icon" href="../shared/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<!--
+  PLACEHOLDERS: every element with class "ph" is waiting for real content.
+  Search this file for class="ph" or see README.md for the full list.
+-->
+<style>
+:root{color-scheme:light;--ink:#07222e;--sky:#19addf;--sun:#ffc531;--coral:#ff7a66;--pink:#ffb3c7;--paper:#fff;--soft:#4a626d;--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;overflow-x:clip}
+body{margin:0;color:var(--ink);font:400 17px/1.55 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:var(--sun);color:var(--ink)}
+a{color:inherit}h1,h2,h3,p,ul,dl,dd,ol{margin:0;padding:0}ul,ol{list-style:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{background:#12394a}.btn:active{transform:scale(.97)}
+.btn.lite{background:#fff;color:var(--ink)}.btn.lite:hover{background:#eaf7fc}
+.skip{position:absolute;left:-999px;top:8px;z-index:99;background:#fff;padding:10px 16px}.skip:focus{left:8px}
+
+/* hero */
+#top{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.slide{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.slide.on{visibility:visible;z-index:2}.slide.next{visibility:visible;z-index:1}
+.frame{position:absolute;width:1440px;height:900px;left:0;top:0;transform-origin:0 0}
+.layer{position:absolute;inset:0;pointer-events:none}
+.word{position:absolute;left:0;width:1440px;text-align:center;white-space:nowrap;font-weight:800;line-height:1;color:#fff}
+.layer svg{position:absolute;inset:0;width:1440px;height:900px;overflow:visible}
+[data-n]{pointer-events:all;cursor:pointer}
+.inst{transform-origin:720px 440px}
+.bit{position:absolute;animation:bob 4s ease-in-out infinite alternate}
+.layer .bit svg{position:static;width:100%;height:auto;display:block}
+@keyframes bob{from{transform:translateY(-8px) rotate(calc(var(--r) - 4deg))}to{transform:translateY(8px) rotate(calc(var(--r) + 4deg))}}
+.str.hit{animation:buzz .5s linear}
+@keyframes buzz{0%,30%,60%{transform:translateX(2.6px)}15%,45%,75%{transform:translateX(-2.6px)}100%{transform:none}}
+.key.hit rect{filter:brightness(.82)}.key.hit{transform:translateY(5px)}
+.dr{transform-box:fill-box;transform-origin:center;transition:transform .25s var(--e)}.dr.hit{transform:scale(.94);transition:none}
+.cy.hit{transform:rotate(7deg)}
+.wave{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;opacity:.0;transition:opacity .5s}.sing .wave{opacity:1;transition:none}
+.fly{position:absolute;z-index:8;width:34px;pointer-events:none;color:#fff;animation:fly 1.3s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--dx),-190px) rotate(25deg);opacity:0}}
+header{position:absolute;z-index:10;left:48px;right:48px;top:24px;display:flex;align-items:center;gap:32px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:19px;line-height:1.05;margin-right:auto}
+.logo svg{width:44px;height:44px}
+nav{display:flex;gap:30px;font-weight:500}
+nav a,.foot a{text-decoration:none;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .3s}
+nav a:hover,.foot a:hover{background-size:100% 2px}
+.say{position:absolute;z-index:10;left:48px;bottom:40px;width:350px}
+h1{font-weight:800;font-size:44px;line-height:1;letter-spacing:-.025em;margin-bottom:12px}
+.say p{font-size:17px;line-height:1.45}
+.pick{position:absolute;z-index:10;left:50%;bottom:34px;transform:translateX(-50%);display:flex;align-items:center;gap:10px}
+.tabs{position:relative;display:flex}
+.tabs button,.arrow{border:0;background:none;cursor:pointer;min-height:48px;padding:0 15px;font-weight:600;font-size:18px}
+.arrow{width:48px;padding:12px}.arrow svg{display:block;width:24px}
+.bar{position:absolute;left:0;bottom:6px;height:3px;border-radius:3px;background:var(--ink);width:10px;transition:transform .6s cubic-bezier(.65,0,.35,1),width .6s cubic-bezier(.65,0,.35,1)}
+.go{position:absolute;z-index:10;right:48px;bottom:40px;text-align:right;display:grid;justify-items:end;gap:12px}
+.hint{font-weight:500;font-size:16px}
+.rise{animation:rise .9s var(--e) both}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+
+/* sections */
+section{padding:112px 48px}
+.in{max-width:1240px;margin:auto}
+h2{font-weight:800;font-size:clamp(36px,5vw,64px);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.lead{font-size:20px;max-width:34em;margin-top:18px;color:var(--soft)}
+.dark .lead{color:#b9cdd6}
+.ph{border-bottom:2px dashed color-mix(in srgb,currentColor 40%,transparent)}
+#courses{background:#fff}
+.cs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.c{position:relative;border-radius:28px;overflow:hidden;padding:26px 24px 0;min-height:560px;display:flex;flex-direction:column}
+.c h3{font-weight:800;font-size:40px;line-height:1;letter-spacing:-.03em;margin-bottom:12px}
+.c dl{margin-top:16px;font-size:15px;display:grid;gap:4px}.c dl div{display:flex;gap:8px}.c dt{font-weight:600}
+.c .pic{margin:auto -24px 0;height:270px}.c .pic svg{width:100%;height:100%;display:block}
+.c .pic [data-n]{pointer-events:none}
+#path{background:var(--sun)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:60px;border-top:5px solid var(--ink)}
+.steps li{padding:26px 28px 0 0;position:relative}
+.steps li::before{content:"";position:absolute;top:-16px;left:0;width:27px;height:27px;border-radius:50%;background:var(--ink)}
+.steps h3{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+#teachers,footer{background:var(--ink);color:#fff}
+.ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.ts svg{display:block;width:100%;border-radius:28px}
+.ts h3{margin-top:16px;font-size:22px;font-weight:600;line-height:1.3}.ts p{color:#b9cdd6}
+#recitals{background:var(--pink)}
+.rs{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-top:56px;align-items:end}
+.rs strong{display:block;font-weight:800;font-size:clamp(44px,5vw,68px);line-height:.95;letter-spacing:-.04em}
+.rs li:first-child strong{font-size:clamp(110px,17vw,236px);line-height:.8}
+.rs p{margin:14px 0 6px;max-width:26em;min-height:3.1em}.rs a,.rate a{font-weight:600;text-underline-offset:4px;display:inline-block;padding:9px 0}
+#reviews{background:#fff}
+.rate{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center}
+.rate .big{font-weight:800;font-size:clamp(130px,20vw,270px);line-height:.8;letter-spacing:-.06em;color:var(--sky)}
+.rate .lead{margin-bottom:10px}
+#trial{background:var(--sky)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+#trial .lead{color:var(--ink)}
+form{background:#fff;border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select{height:50px;border:2px solid #b7c8d0;border-radius:12px;padding:0 14px;background:#fff;font-size:17px;font-weight:400;width:100%}
+input:focus,select:focus{border-color:var(--ink);outline:0}
+form .btn,.sent,.w{grid-column:1/-1}
+.sent{background:#e6f6fc;border-radius:16px;padding:18px;font-size:16px}.sent[hidden]{display:none}.sent .btn{margin-top:14px}
+.info{margin-top:36px;display:grid;gap:22px}.info dt{font-weight:600}.info dd{font-size:19px}.info a{text-underline-offset:4px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:0 24px;max-width:360px}
+footer{padding:56px 48px}
+.foot{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}
+.foot p{margin-right:auto}
+
+@media(max-width:1180px){.say{width:270px}h1{font-size:36px}.go .hint{max-width:170px}}
+@media(max-width:1000px),(max-aspect-ratio:1/1){
+ nav{display:none}header{left:20px;right:20px;top:14px}header .btn{min-height:44px;padding:0 18px;font-size:15px}
+ .pick{top:72px;bottom:auto;width:100%;justify-content:center}.arrow{display:none}.tabs button{font-size:17px;padding:0 13px}
+ .say{left:20px;right:20px;width:auto;bottom:88px;text-align:center}h1{font-size:clamp(32px,9vw,52px);margin-bottom:8px}.say p{max-width:26em;margin:auto}
+ .go{left:20px;right:20px;bottom:22px;display:block}.go .btn{width:100%;max-width:420px;margin:auto;display:flex}.go .hint{display:none}
+}
+@media(max-width:1000px){
+ section{padding:80px 20px}footer{padding:44px 20px}
+ .cs,.ts,.steps{grid-template-columns:1fr 1fr}.steps{row-gap:40px}.steps li:nth-child(3)::before{top:-3px;display:none}.steps li{padding-right:20px}
+ .rs{grid-template-columns:1fr 1fr}.rs li:first-child{grid-column:1/-1}.two{grid-template-columns:1fr;gap:44px}.rate{gap:36px}
+}
+@media(max-width:600px){
+ .cs{grid-template-columns:1fr}.c{min-height:0}.c .pic{height:230px;margin-top:18px}
+ .steps{grid-template-columns:1fr;border-top:0;border-left:5px solid var(--ink);gap:34px;margin-left:11px}.steps li{padding:0 0 0 30px}.steps li::before,.steps li:nth-child(3)::before{display:block;top:1px;left:-16px}
+ .rate{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:22px}.rs{gap:36px 24px}.rs li:not(:first-child) strong{font-size:36px}.rs p{min-height:0}
+}
+@media(max-height:700px){.say p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}.bit{transform:rotate(var(--r))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#courses">Skip to courses</a>
+<main>
+<div id="top" role="region" aria-label="Instruments you can learn and play here">
+  <div id="slides" aria-hidden="true"></div>
+  <header class="rise">
+    <a class="logo" href="#top" aria-label="Dwi Academy of Music, home">
+      <svg viewBox="-190 -263 436 453" aria-hidden="true"><path fill="currentColor" d="M76 -161.0A178 178 0 1 0 0 178H109V137H0A137 137 0 1 1 76 -114.0ZM46 -107.0A116.5 116.5 0 1 0 116.5 0H75.500A75.5 75.5 0 1 1 46 -59.9ZM76 5V-251H101A133 133 0 0 1 234 -118H193A92 92 0 0 0 116.5 -208.7V5ZM135 137h41v41h-41Z"/></svg>
+      <span>Dwi Academy<br>of Music</span></a>
+    <nav aria-label="Main"><a href="#courses">Courses</a><a href="#teachers">Teachers</a><a href="#recitals">Recitals</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#trial">Free trial</a>
+  </header>
+  <div class="say rise" style="animation-delay:.15s"><h1>Dive into the world of music</h1><p>Classes for all ages and levels in Hatigaon, Guwahati.</p></div>
+  <div class="pick rise" style="animation-delay:.3s">
+    <button class="arrow" id="prev" aria-label="Previous instrument"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14H4M12 6l-8 8 8 8"/></svg></button>
+    <div class="tabs" id="tabs"><span class="bar" id="bar"></span></div>
+    <button class="arrow" id="nextb" aria-label="Next instrument"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h20M16 6l8 8-8 8"/></svg></button>
+  </div>
+  <div class="go rise" style="animation-delay:.4s"><p class="hint" id="hint"></p><a class="btn" href="#trial">Book a free trial class</a></div>
+</div>
+
+<section id="courses"><div class="in">
+  <h2>Four instruments. Start with any of them.</h2>
+  <p class="lead">No experience needed. Come in as a complete beginner, or bring what you already know and build on it.</p>
+  <div class="cs" id="cs"></div>
+</div></section>
+
+<section id="path"><div class="in">
+  <h2>From your first class to the stage</h2>
+  <ol class="steps">
+    <li><h3>Free trial</h3><p>Visit the academy, meet a teacher and try the instrument.</p></li>
+    <li><h3>Regular classes</h3><p>Learn technique and songs at your own level.</p></li>
+    <li><h3>Student recital</h3><p>Perform for family and friends. We see performing as part of learning.</p></li>
+    <li><h3>Graded exams</h3><p>Take graded exams at the academy. <span class="ph">Exam board to be added.</span></p></li>
+  </ol>
+</div></section>
+
+<section id="teachers" class="dark"><div class="in">
+  <h2>Meet your teachers</h2>
+  <p class="lead">The people who will sit beside you while you learn.</p>
+  <div class="ts" id="ts"></div>
+</div></section>
+
+<section id="recitals"><div class="in">
+  <h2>Our students play live</h2>
+  <ol class="rs">
+    <li><strong>100+</strong><p>students took the stage in summer 2026.</p><a href="https://www.instagram.com/dwiacademyofmusic/reel/DdJEHa3SXgv/">Watch the summer recital</a></li>
+    <li><strong>Jan 2026</strong><p>Student’s Recital 2.0, an evening of confidence and growth.</p><a href="https://www.instagram.com/dwiacademyofmusic/reel/DTsnh3ikgeE/">Watch Recital 2.0</a></li>
+    <li><strong>Jun 2025</strong><p>Our very first student recital.</p><a href="https://www.instagram.com/dwiacademyofmusic/reel/DK0EEnkT2r0/">Watch the first recital</a></li>
+  </ol>
+</div></section>
+
+<section id="reviews"><div class="in rate">
+  <p class="big">4.9</p>
+  <div><h2>Rated by 54 people on Google</h2><p class="lead">Families mention the teachers, the welcoming atmosphere and the attention each student gets. Rating as of December 2026.</p>
+  <a href="https://www.google.com/maps/place/Dwi+Academy+Of+Music/@26.1394109,91.7858273,17z">Read the reviews on Google</a></div>
+</div></section>
+
+<section id="trial"><div class="in two">
+  <div>
+    <h2>Your first class is free</h2>
+    <p class="lead">Tell us what you would like to play. We book trial classes through Instagram messages, or you can call.</p>
+    <dl class="info" id="contact">
+      <div><dt>Call</dt><dd><a href="tel:+917259672680">072596 72680</a></dd></div>
+      <div><dt>Visit</dt><dd>19th Bylane, Lakhimi Nagar Rd, Hatigaon, Guwahati, Assam 781006<br><a href="https://www.google.com/maps/place/Dwi+Academy+Of+Music/@26.1394109,91.7858273,17z">Get directions</a></dd></div>
+      <div><dt id="open">Hours</dt><dd class="hours"><span>Tue to Fri</span><span>11 AM to 8 PM</span><span>Sat and Sun</span><span>10 AM to 7 PM</span><span>Monday</span><span>Closed</span></dd></div>
+    </dl>
+  </div>
+  <form id="f">
+    <label>Student’s name<input id="name" autocomplete="name" required></label>
+    <label>Age group<select id="age"><option>Child</option><option>Teenager</option><option>Adult</option></select></label>
+    <label>Instrument<select id="want"><option>Guitar</option><option>Piano</option><option>Vocals</option><option>Drums</option></select></label>
+    <label>Experience<select id="lvl"><option>Complete beginner</option><option>Some experience</option><option>Experienced</option></select></label>
+    <label class="w">Best day and time<input id="when" placeholder="Saturday morning"></label>
+    <button class="btn">Write my message</button>
+    <div class="sent" id="sent" role="status" hidden><p id="msg"></p><p id="copied" style="margin-top:10px;font-weight:600"></p><a class="btn" href="https://ig.me/m/dwiacademyofmusic" target="_blank" rel="noopener">Open Instagram to send it</a></div>
+  </form>
+</div></section>
+</main>
+
+<footer class="dark"><div class="in foot">
+  <p>Dwi Academy of Music, Hatigaon, Guwahati</p>
+  <a href="#courses">Courses</a><a href="#teachers">Teachers</a><a href="#recitals">Recitals</a><a href="#contact">Contact</a><a href="https://www.instagram.com/dwiacademyofmusic/">Instagram</a><a href="tel:+917259672680">072596 72680</a><a href="#top">Back to top</a>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const range=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+
+/* ---------- drawings (all original SVG, 1440 x 900 frame) ---------- */
+const defs=`<defs>
+<radialGradient id="wood" cx=".4" cy=".35" r=".8"><stop stop-color="#ffd98a"/><stop offset=".6" stop-color="#eda03c"/><stop offset="1" stop-color="#b8601d"/></radialGradient>
+<linearGradient id="neck"><stop stop-color="#6d3a22"/><stop offset=".5" stop-color="#4a2314"/><stop offset="1" stop-color="#2f140a"/></linearGradient>
+<linearGradient id="steel"><stop stop-color="#7f929b"/><stop offset=".3" stop-color="#fff"/><stop offset=".65" stop-color="#b6c4cb"/><stop offset="1" stop-color="#5c707a"/></linearGradient>
+<radialGradient id="ball" cx=".35" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b9c7ce"/><stop offset="1" stop-color="#4d626d"/></radialGradient>
+<linearGradient id="body"><stop stop-color="#0c3040"/><stop offset=".3" stop-color="#2c6379"/><stop offset=".6" stop-color="#0c3040"/><stop offset="1" stop-color="#051720"/></linearGradient>
+<linearGradient id="brass" x2="1" y2="1"><stop stop-color="#ffe9a3"/><stop offset=".5" stop-color="#eab53a"/><stop offset="1" stop-color="#a86f10"/></linearGradient>
+<linearGradient id="shell"><stop stop-color="#0a87b4"/><stop offset=".3" stop-color="#4fcdf5"/><stop offset=".7" stop-color="#0f9ccd"/><stop offset="1" stop-color="#076489"/></linearGradient>
+<linearGradient id="white" x2="0" y2="1"><stop stop-color="#e9eef0"/><stop offset=".15" stop-color="#fff"/><stop offset="1" stop-color="#f3f1ea"/></linearGradient>
+<pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H16M0 0V16" stroke="#24414f" stroke-width="5" opacity=".75"/></pattern>
+</defs>`;
+const mark='<g transform="scale(.106) translate(198 263)"><path fill="#00b1f0" d="M76 -161.0A178 178 0 1 0 0 178H109V137H0A137 137 0 1 1 76 -114.0ZM46 -107.0A116.5 116.5 0 1 0 116.5 0H75.500A75.5 75.5 0 1 1 46 -59.9ZM76 5V-251H101A133 133 0 0 1 234 -118H193A92 92 0 0 0 116.5 -208.7V5ZM135 137h41v41h-41Z"/></g>';
+
+const guitar=()=>`<g transform="translate(720 428) rotate(13) scale(.93) translate(-180 -402)">
+<path transform="translate(10 12)" fill="#07222e" opacity=".22" d="M180 392C120 372 70 392 62 446 56 490 88 512 84 548 80 584 30 604 30 676 30 750 98 792 180 792S330 750 330 676C330 604 280 584 276 548 272 512 304 490 298 446 290 392 240 372 180 392Z"/>
+<path fill="url(#wood)" stroke="#6b2f10" stroke-width="9" d="M180 392C120 372 70 392 62 446 56 490 88 512 84 548 80 584 30 604 30 676 30 750 98 792 180 792S330 750 330 676C330 604 280 584 276 548 272 512 304 490 298 446 290 392 240 372 180 392Z"/>
+<path fill="none" stroke="#fff3cf" stroke-width="3" opacity=".8" d="M180 404C126 384 82 402 74 448 68 488 100 512 96 550 92 590 42 610 42 676 42 740 104 780 180 780S318 740 318 676C318 610 268 590 264 550 260 512 292 488 286 448 278 402 234 384 180 404Z"/>
+<circle cx="180" cy="545" r="58" fill="none" stroke="#7b3512" stroke-width="6"/><circle cx="180" cy="545" r="48" fill="#2a1007"/>
+<path fill="#7b2c14" d="M232 520c40 6 54 50 34 92-10 20-30 12-36-6-6-20 10-30 10-52 0-14-4-22-8-34Z"/>
+<rect x="146" y="92" width="68" height="410" rx="4" fill="url(#neck)"/>
+${[132,168,202,234,264,292,318,343,366,388,409,429,448,466].map(y=>`<path d="M146 ${y}H214" stroke="#e6d9b8" stroke-width="3"/>`).join('')}
+${[185,249,305,355,419].map(y=>`<circle cx="180" cy="${y}" r="6" fill="#fff6df"/>`).join('')}
+<path d="M142 96 130 8q50-20 100 0L218 96Z" fill="#5a2a14"/><rect x="144" y="92" width="72" height="8" rx="3" fill="#fff6df"/>
+${[24,48,72].map(y=>`<g fill="url(#steel)"><rect x="104" y="${y}" width="32" height="14" rx="7"/><rect x="224" y="${y}" width="32" height="14" rx="7"/><circle cx="153" cy="${y+7}" r="5"/><circle cx="207" cy="${y+7}" r="5"/></g>`).join('')}
+<path d="M106 672q74-12 148 0l-6 28q-68 8-136 0Z" fill="#3b1a0c"/><rect x="146" y="674" width="68" height="6" fill="#fff6df"/>
+${range(6,i=>`<g data-n="${i}" data-k="guitar"><g class="str"><path d="M${154+i*10.4} 96V682" stroke="#fffdf2" stroke-width="${3.4-i*.35}"/></g><rect x="${148.8+i*10.4}" y="96" width="10.4" height="590" fill="transparent"/></g>`)}
+</g>`;
+
+const piano=()=>{const W=60,bl=[0,1,3,4,5,7,8,10,11,12];return `<g transform="translate(720 590) rotate(-6) translate(-450 -170)">
+<rect x="14" y="26" width="900" height="336" rx="30" fill="#07222e" opacity=".2"/><rect y="14" width="900" height="336" rx="30" fill="#04161e"/><rect width="900" height="336" rx="30" fill="#12394a"/>
+<rect x="30" y="22" width="190" height="42" rx="9" fill="#051a23"/>${range(16,i=>`<path d="M${42+i*11} 32v22" stroke="#2a5b70" stroke-width="4"/>`)}<rect x="680" y="22" width="190" height="42" rx="9" fill="#051a23"/>${range(16,i=>`<path d="M${692+i*11} 32v22" stroke="#2a5b70" stroke-width="4"/>`)}
+<rect x="380" y="20" width="140" height="46" rx="9" fill="#19addf"/><path d="M394 44q9-24 18 0t18 0 18 0 18 0 18 0 18 0" fill="none" stroke="#fff" stroke-width="4"/>
+${[258,300,342,558,600,642].map((x,i)=>`<circle cx="${x}" cy="43" r="14" fill="url(#steel)"/><path d="M${x} 43l${i%2?7:-6}-9" stroke="#07222e" stroke-width="3"/>`).join('')}
+<rect x="24" y="80" width="852" height="8" fill="#ff7a66"/><rect x="24" y="88" width="852" height="232" rx="6" fill="#04161e"/>
+${range(14,i=>`<g class="key" data-n="${i}" data-k="piano"><rect x="${31+i*W}" y="88" width="${W-3}" height="224" rx="7" fill="url(#white)"/></g>`)}
+${bl.map(i=>`<g class="key" data-n="${i+.5}" data-k="piano"><rect x="${31+(i+1)*W-20}" y="88" width="37" height="136" rx="5" fill="#0a1d26"/><rect x="${31+(i+1)*W-15}" y="90" width="27" height="120" rx="4" fill="#24414f"/></g>`).join('')}
+</g>`};
+
+const mic=()=>`<g class="mic" transform="translate(720 430) rotate(20)">
+<path class="wave" d="M-190-300a190 190 0 0 0 0 230M-240-330a250 250 0 0 0 0 290M190-300a190 190 0 0 1 0 230M240-330a250 250 0 0 1 0 290"/>
+<path d="M-88-60 -52 390q52 22 104 0L88-60Z" fill="#07222e" opacity=".2" transform="translate(16 14)"/>
+<path d="M-88-60-52 390q52 22 104 0L88-60Z" fill="url(#body)"/>
+<rect x="-26" y="70" width="52" height="92" rx="26" fill="#04161e"/><rect x="-17" y="80" width="34" height="42" rx="17" fill="#ffc531"/>
+<path d="M-60 290q60 22 120 0l-1.500 18q-58 22-117 0Z" fill="#19addf"/>
+<circle cy="-190" r="150" fill="url(#ball)"/><circle cy="-190" r="150" fill="url(#mesh)"/><ellipse cx="-50" cy="-250" rx="54" ry="34" fill="#fff" opacity=".45" transform="rotate(-35 -50 -250)"/>
+<rect x="-154" y="-208" width="308" height="34" rx="12" fill="url(#steel)"/><path d="M-108-84h216l-14 40H-94Z" fill="url(#steel)"/>
+${range(8,i=>`<rect data-n="${7-i}" data-k="vocals" x="-150" y="${-340+i*90}" width="300" height="90" fill="transparent"/>`)}
+</g>`;
+
+const tom=(n,x,y,w,h,r)=>`<g class="dr" data-n="${n}" data-k="drums"><g transform="rotate(${r} ${x} ${y})"><path d="M${x-w} ${y}v${h}a${w} ${w*.32} 0 0 0 ${2*w} 0v${-h}Z" fill="url(#shell)"/>${[-.7,0,.7].map(k=>`<rect x="${x+k*w-5}" y="${y+w*.26}" width="10" height="${h*.7}" rx="5" fill="url(#steel)"/>`).join('')}<ellipse cx="${x}" cy="${y}" rx="${w+4}" ry="${w*.34}" fill="url(#steel)"/><ellipse cx="${x}" cy="${y-2}" rx="${w-6}" ry="${w*.28}" fill="#fff"/></g></g>`;
+const cym=(n,x,y,w,r)=>`<g class="dr cy" data-n="${n}" data-k="drums"><g transform="rotate(${r} ${x} ${y})"><ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w*.2}" fill="url(#brass)"/>${[.8,.6,.4].map(k=>`<ellipse cx="${x}" cy="${y-1}" rx="${w*k}" ry="${w*.2*k}" fill="none" stroke="#8a5a0a" opacity=".45" stroke-width="2"/>`).join('')}<ellipse cx="${x}" cy="${y-6}" rx="${w*.2}" ry="${w*.1}" fill="#ffe9a3"/></g></g>`;
+const drums=()=>`<g><g stroke="url(#steel)" stroke-width="11" stroke-linecap="round" fill="none"><path d="M430 350 431 730M431 660l-52 78M431 660l52 78M1030 250 1031 730M1031 660l-52 78M1031 660l52 78M540 600v130M540 650l-44 84M540 650l44 84M880 640v100M980 640v100"/></g>
+<ellipse cx="720" cy="752" rx="330" ry="20" fill="#07222e" opacity=".18"/>
+<path d="M690 330v90M750 330v90" stroke="#5c707a" stroke-width="14"/>
+<g class="dr" data-n="0" data-k="drums"><circle cx="720" cy="580" r="172" fill="#076489"/><circle cx="720" cy="580" r="172" fill="none" stroke="url(#shell)" stroke-width="24"/><circle cx="720" cy="580" r="150" fill="#fff"/><circle cx="720" cy="580" r="150" fill="none" stroke="#cfdbe0" stroke-width="5"/><g transform="translate(632 487) scale(3.900)">${mark}</g></g>
+${tom(1,540,510,92,64,-3)}${tom(4,930,520,98,136,3)}${tom(2,625,330,82,88,-9)}${tom(3,812,330,86,92,9)}
+<ellipse cx="430" cy="368" rx="96" ry="17" fill="#a86f10"/>${cym(5,430,350,98,-4)}${cym(6,1030,240,132,12)}</g>`;
+
+const bits={
+note:'<svg viewBox="0 0 60 80"><ellipse cx="18" cy="64" rx="17" ry="13" transform="rotate(-20 18 64)" fill="currentColor"/><path d="M34 60V6c4 14 22 14 20 36" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg>',
+two:'<svg viewBox="0 0 100 90"><path d="M32 72V18l54-10v54" fill="none" stroke="currentColor" stroke-width="8"/><path d="M28 14 90 3v18L28 32Z" fill="currentColor"/><ellipse cx="19" cy="73" rx="17" ry="13" transform="rotate(-20 19 73)" fill="currentColor"/><ellipse cx="73" cy="63" rx="17" ry="13" transform="rotate(-20 73 63)" fill="currentColor"/></svg>',
+plec:'<svg viewBox="0 0 80 88"><path d="M40 86C22 72 2 38 4 16 6 0 74 0 76 16 78 38 58 72 40 86Z" fill="currentColor"/><path d="M18 18q22-9 44 0" stroke="#fff" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/></svg>',
+sharp:'<svg viewBox="0 0 70 90"><path d="M24 8v78M46 4v78M8 36l54-10M8 66l54-10" stroke="currentColor" stroke-width="10" stroke-linecap="round"/></svg>',
+stick:'<svg viewBox="0 0 40 200"><path d="M14 194 17 28h6l3 166q-6 8-12 0Z" fill="#f2c27a"/><ellipse cx="20" cy="17" rx="9" ry="16" fill="#fff3da"/></svg>'};
+const spots=[['two',300,190,96,-8],['a',1050,150,70,14],['note',330,560,62,10],['b',1130,560,84,-14],['sharp',1255,195,54,8]];
+
+/* ---------- instruments ---------- */
+const L=[
+ {k:'guitar',w:'Guitar',bg:'#19addf',c:'#ffc531',a:'plec',b:'plec',svg:guitar,box:'455 385 480 440',hint:'Drag across the strings',t:'Chords, picking and full songs, one string at a time.'},
+ {k:'piano',w:'Piano',bg:'#ffc531',c:'#ff7a66',a:'note',b:'two',svg:piano,box:'560 390 500 420',hint:'Play the keys',t:'Both hands, reading music and pieces you will want to perform.'},
+ {k:'vocals',w:'Vocals',bg:'#ff7a66',c:'#ffc531',a:'note',b:'sharp',svg:mic,box:'470 50 560 480',hint:'Slide along the microphone',t:'Breath, pitch and the confidence to sing in front of people.'},
+ {k:'drums',w:'Drums',bg:'#ffb3c7',c:'#19addf',a:'stick',b:'note',svg:drums,box:'330 180 800 600',hint:'Hit the kit',t:'Timing, grooves and fills on a full kit.'}];
+$('slides').innerHTML=defs.replace('<defs>','<svg width="0" height="0" style="position:absolute"><defs>')+'</svg>'+L.map(d=>`<div class="slide" style="background:${d.bg}"><div class="frame">
+<div class="layer" data-f=".4"><div class="word">${d.w}</div></div>
+<div class="layer" data-f=".18"><svg viewBox="0 0 1440 900"><g class="inst">${d.svg()}</g></svg></div>
+<div class="layer" data-f=".55">${spots.map(([p,x,y,w,r],i)=>`<div class="bit" style="left:${x}px;top:${y}px;width:${d[p]=='stick'?30:w}px;color:${i%2||i==4?d.c:'#07222e'};--r:${d[p]=='stick'?32:r}deg;animation-duration:${3.4+i*.37}s;animation-delay:-${i*.9}s">${bits[d[p]||p]}</div>`).join('')}</div>
+<div class="layer" data-f=".75"><div class="bit" style="left:-20px;top:250px;width:210px;color:${d.c};filter:blur(9px);--r:-14deg">${bits.two}</div><div class="bit" style="left:1290px;top:480px;width:170px;color:#fff;filter:blur(9px);--r:12deg">${bits.note}</div></div>
+</div></div>`).join('');
+$('tabs').insertAdjacentHTML('beforeend',L.map(d=>`<button>${d.w}</button>`).join(''));
+$('cs').innerHTML=L.map(d=>`<article class="c" style="background:${d.bg}"><h3>${d.w}</h3><p>${d.t}</p><dl><div><dt>Class length</dt><dd class="ph">to be added</dd></div><div><dt>Fees</dt><dd class="ph">to be added</dd></div></dl><div class="pic" aria-hidden="true"><svg viewBox="${d.box}" preserveAspectRatio="xMidYMin slice">${d.svg()}</svg></div></article>`).join('');
+$('ts').innerHTML=L.map((d,i)=>`<article><svg viewBox="0 0 300 340" role="img" aria-label="Teacher photo to be added"><rect width="300" height="340" fill="${d.bg}"/><path d="M30 340c0-90 50-126 120-126s120 36 120 126Z" fill="#07222e"/><rect x="126" y="170" width="48" height="70" rx="22" fill="#fff"/><ellipse cx="150" cy="130" rx="54" ry="64" fill="#fff"/><path d="${['M94 130c-6-90 118-90 112 0-18-34-50-44-112 0Z','M92 176c-28-156 144-156 116 0-8-40-14-66-40-78-22 24-50 20-66 20-6 20-6 40-10 58Z','M96 118c0-76 108-76 108 0-30-20-74-24-108 0Z','M90 150c-20-116 140-116 120 0-4-26-10-40-20-50-30 14-60 12-82 2-10 12-14 26-18 48Z'][i]}" fill="#07222e"/></svg><h3><span class="ph">Name to be added</span></h3><p>${d.w} teacher</p></article>`).join('');
+
+/* ---------- slider ---------- */
+const S=[...document.querySelectorAll('.slide')],T=[...$('tabs').querySelectorAll('button')],top_=$('top');
+let cur=0,busy=false,auto=!still,W=0,timer;
+const cv=document.createElement('canvas').getContext('2d');
+function fit(){
+  const w=top_.clientWidth,h=top_.clientHeight,m=matchMedia('(max-width:1000px),(max-aspect-ratio:1/1)').matches;
+  const u=m?Math.min(w/700,(h-370)/640):Math.min(w/1440,h/900), cy=m?(122+h-232)/2:h*.5-10*u;
+  W=1440*u;
+  for(const [i,s] of S.entries()){
+    s.firstElementChild.style.transform=`translate(${w/2-720*u}px,${cy-440*u}px) scale(${u})`;
+    const e=s.querySelector('.word');cv.font='800 100px Outfit,sans-serif';
+    const f=Math.min(440,Math.min(1340,w/u*.93)/cv.measureText(L[i].w).width*104);
+    e.style.fontSize=f+'px';e.style.letterSpacing='-.03em';e.style.top=({piano:290,drums:275}[L[i].k]||400)-f*.5+'px';
+    s.querySelector('.inst').style.transform=L[i].k=='piano'?(m?'scale(.72)':'translate(45px,-30px) scale(.86)'):'';
+  }
+  mark_();
+}
+function mark_(){const t=T[cur];$('bar').style.width=t.offsetWidth-30+'px';$('bar').style.transform=`translateX(${t.offsetLeft+15}px)`;T.forEach((b,i)=>b.setAttribute('aria-pressed',i==cur));$('hint').textContent=L[cur].hint+(cur?', or press 1 to 7':', or press 1 to 6')}
+const C=[[0,0],[.134,.012],[.278,.047],[.412,.105],[.485,.158],[.546,.246],[.583,.55],[.62,.825],[.69,.9],[.79,.94],[.93,.975],[1,1]];
+const cover=t=>{let i=1;while(i<C.length-1&&t>C[i][0])i++;const [a,b]=[C[i-1],C[i]],k=Math.min(1,Math.max(0,(t-a[0])/(b[0]-a[0])));return a[1]+(b[1]-a[1])*(3*k*k-2*k*k*k)};
+function show(n,dir){
+  n=(n+L.length)%L.length;if(busy||n==cur)return;
+  const A=S[cur],B=S[n],la=[...A.querySelectorAll('.layer')],lb=[...B.querySelectorAll('.layer')];cur=n;mark_();
+  const end=()=>{A.classList.remove('on');A.style.clipPath='';B.classList.remove('next');B.classList.add('on');[...la,...lb].forEach(l=>l.style.transform='');busy=false};
+  if(still)return end();
+  busy=true;B.classList.add('next');const t0=performance.now(),D=1440;
+  const step=now=>{const t=Math.max(0,now-t0)/970,c=cover(Math.min(1,t)),q=Math.min(1,Math.max(0,(t-.5)/.42)),k=1-(1-q)*(1-q);
+    A.style.clipPath=dir>0?`inset(0 ${c*100}% 0 0)`:`inset(0 0 0 ${c*100}%)`;
+    la.forEach(l=>l.style.transform=`translateX(${-dir*c*.14*D}px)`);lb.forEach(l=>l.style.transform=`translateX(${dir*(1-k)*l.dataset.f*D}px)`);
+    t<1?requestAnimationFrame(step):end()};
+  requestAnimationFrame(step);
+}
+const stop=()=>{auto=false;clearInterval(timer)};
+const seen=()=>top_.getBoundingClientRect().bottom>innerHeight*.4;
+T.forEach((b,i)=>b.onclick=()=>{stop();show(i,i>cur?1:-1)});
+$('prev').onclick=()=>{stop();show(cur-1,-1)};$('nextb').onclick=()=>{stop();show(cur+1,1)};
+timer=setInterval(()=>{if(auto&&!document.hidden&&seen())show(cur+1,1)},5000);
+
+/* ---------- sound (made in the browser, no audio files) ---------- */
+let ac,out;
+function audio(){
+  if(!ac){const X=window.AudioContext||window.webkitAudioContext;if(!X)return null;ac=new X();out=ac.createDynamicsCompressor();const g=ac.createGain();g.gain.value=.6;out.connect(g).connect(ac.destination)}
+  if(ac.state=='suspended')ac.resume().catch(()=>{});return ac}
+const env=(v,d,a=.004)=>{const g=ac.createGain(),t=ac.currentTime;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d);g.connect(out);return g};
+const osc=(f,ty,g,d)=>{const o=ac.createOscillator();o.type=ty;o.frequency.value=f;o.connect(g);o.start();o.stop(ac.currentTime+d);return o};
+const noise=(d,v,ty,f)=>{const b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=Math.random()*2-1;const s=ac.createBufferSource(),q=ac.createBiquadFilter();s.buffer=b;q.type=ty;q.frequency.value=f;s.connect(q).connect(env(v,d));s.start()};
+const semi=(b,n)=>b*2**(n/12),maj=[0,2,4,5,7,9,11];
+const play={
+ guitar(n){const f=[82.41,110,146.83,196,246.94,329.63][n],r=ac.sampleRate,N=Math.round(r/f),b=ac.createBuffer(1,r*2.2,r),x=b.getChannelData(0);
+  for(let i=0;i<N;i++)x[i]=Math.random()*2-1;for(let i=N;i<x.length;i++)x[i]=.4982*(x[i-N]+(i>N?x[i-N-1]:0));
+  const s=ac.createBufferSource();s.buffer=b;s.connect(env(.6,2.1));s.start()},
+ piano(n){const i=Math.floor(n),f=semi(261.63,maj[i%7]+12*Math.floor(i/7)+(n%1?1:0));[[1,.4,1.8],[2,.16,1.1],[3,.07,.7],[4,.04,.4]].forEach(([m,v,d])=>osc(f*m,'sine',env(v,d),d))},
+ vocals(n){const f=semi(220,maj[n%7]+12*Math.floor(n/7)),d=1,g=env(.9,d,.09);[[730,8,1],[1090,9,.6],[2440,10,.3]].forEach(([q,Q,v])=>{const b=ac.createBiquadFilter(),a=ac.createGain();b.type='bandpass';b.frequency.value=q;b.Q.value=Q;a.gain.value=v;const o=osc(f,'sawtooth',b,d),l=ac.createOscillator(),lg=ac.createGain();l.frequency.value=5.5;lg.gain.value=f*.012;l.connect(lg).connect(o.frequency);l.start();l.stop(ac.currentTime+d);b.connect(a).connect(g)})},
+ drums(n){if(n==5)return noise(.09,.35,'highpass',7500);if(n==6)return noise(1.3,.35,'highpass',4800);if(n==1){noise(.2,.55,'highpass',1400);osc(190,'triangle',env(.4,.12),.12);return}
+  const f=[120,0,210,165,110][n],d=n?.4:.45,o=osc(f,'sine',env(1,d),d);o.frequency.exponentialRampToValueAtTime(n?f*.6:42,ac.currentTime+.16)}};
+const timers=new WeakMap();
+function hit(el,x,y){
+  if(!audio())return;const k=el.dataset.k,n=+el.dataset.n;play[k](n);
+  const v=k=='guitar'?el.querySelector('.str'):k=='vocals'?el.closest('.mic'):el,c=k=='vocals'?'sing':'hit';
+  clearTimeout(timers.get(v));v.classList.remove(c);v.getBoundingClientRect();v.classList.add(c);timers.set(v,setTimeout(()=>v.classList.remove(c),k=='guitar'?500:170));
+  if(still)return;const r=top_.getBoundingClientRect(),d=document.createElement('div');d.className='fly';d.innerHTML=Math.random()<.5?bits.note:bits.two;d.style.left=x-r.left-17+'px';d.style.top=y-r.top-40+'px';d.style.setProperty('--dx',Math.random()*120-60+'px');top_.append(d);d.onanimationend=()=>d.remove();
+}
+let down=null,last=null;
+const at=e=>document.elementFromPoint(e.clientX,e.clientY)?.closest('#slides [data-n]');
+top_.addEventListener('pointerdown',e=>{if(e.target.closest('header,.pick,.go'))return;stop();const h=at(e);down={x:e.clientX,y:e.clientY,play:!!h};last=h;if(h&&!busy)hit(h,e.clientX,e.clientY)});
+top_.addEventListener('pointermove',e=>{if(!down?.play||busy)return;const h=at(e);if(h&&h!=last)hit(h,e.clientX,e.clientY);last=h});
+addEventListener('pointerup',e=>{if(!down)return;const dx=e.clientX-down.x,dy=e.clientY-down.y;if(!down.play&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))show(cur+(dx<0?1:-1),dx<0?1:-1);down=null});
+addEventListener('pointercancel',()=>down=null);
+addEventListener('keydown',e=>{if(!seen()||e.target.closest('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key=='ArrowRight'){stop();show(cur+1,1)}else if(e.key=='ArrowLeft'){stop();show(cur-1,-1)}
+  else if(/^[1-7]$/.test(e.key)&&!busy){const el=S[cur].querySelector(`[data-n="${e.key-1}"]`);if(el){stop();const r=el.getBoundingClientRect();hit(el,r.left+r.width/2,r.top+r.height/2)}}});
+
+/* ---------- trial form: writes a message to send on Instagram ---------- */
+$('f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim();
+  const m=`Hi! I would like to book a free trial class. Name: ${v('name')}. Age group: ${v('age')}. Instrument: ${v('want')}. Experience: ${v('lvl')}.${v('when')?` Best time: ${v('when')}.`:''}`;
+  $('msg').textContent=m;$('sent').hidden=false;
+  try{await navigator.clipboard.writeText(m);$('copied').textContent='Copied. Paste it into the Instagram chat.'}catch{$('copied').textContent='Select and copy the message above, then paste it into the Instagram chat.'}};
+
+/* ---------- open now, in Guwahati time ---------- */
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const we=/Sat|Sun/.test(p.weekday),isOpen=p.weekday!='Mon'&&+p.hour>=(we?10:11)&&+p.hour<(we?19:20);
+$('open').textContent=isOpen?'Hours (open now)':'Hours (closed now)';
+
+S[0].classList.add('on');fit();addEventListener('resize',fit);document.fonts?.ready.then(fit);
+}
+</script>
+<script src="../shared/demo.js"></script>
+</body>
+</html>
