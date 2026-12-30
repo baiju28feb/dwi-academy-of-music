@@ -1,6 +1,6 @@
 # Dwi Academy of Music: website designs
 
-Five static designs to compare. No build step. `index.html` is the page for choosing one.
+Six static designs to compare. No build step. `index.html` is the page for choosing one.
 
 | Folder | Design |
 | --- | --- |
@@ -9,8 +9,9 @@ Five static designs to compare. No build step. `index.html` is the page for choo
 | `stage/` | Recital stage with curtains and a spotlight |
 | `rooms/` | Led by photos of the rooms. A built React page that uses React Bits components (licence in the folder) |
 | `woven/` | Names turned into gamosa-style patterns and tunes |
+| `listen/` | A miniature band on a record, with a song you can mix. Scene adapted from Dioramas (code MIT, models CC BY 4.0, see `listen/licences.txt`) |
 
-`shared/` holds the logo, photos, and the facts and trial form used by `stage/` and `woven/`.
+`shared/` holds the logo, photos, and the facts and trial form used by `stage/`, `woven/` and `listen/`.
 
 Run locally with `python3 -m http.server`, then open http://localhost:8000.
 
