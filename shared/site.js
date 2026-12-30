@@ -3,7 +3,7 @@
 const q=s=>document.querySelector(s), opt=a=>a.map(o=>`<option>${o}</option>`).join('');
 const COURSES=[['Guitar','Chords, picking and full songs.'],['Piano','Both hands, reading music and pieces to perform.'],['Vocals','Breath, pitch and confidence.'],['Drums','Timing, grooves and fills on a full kit.']];
 if(q('[data-courses]'))q('[data-courses]').innerHTML=COURSES.map(([n,t])=>`<article><h3>${n}</h3><p>${t}</p><dl>${['Teacher','Class length','Fees'].map(k=>`<div><dt>${k}</dt><dd class="ph">To be added</dd></div>`).join('')}</dl></article>`).join('');
-if(q('[data-info]'))q('[data-info]').innerHTML=`<div><dt>Visit</dt><dd>19th Bylane, Lakhimi Nagar Rd, Hatigaon, Guwahati, Assam 781006<br><a href="https://www.google.com/maps/place/Dwi+Academy+Of+Music/@26.1394109,91.7858273,17z">Get directions</a></dd></div>
+if(q('[data-info]'))q('[data-info]').innerHTML=`<div><dt>Visit</dt><dd>19th Bylane, Lakhimi Nagar Rd, Hatigaon, Guwahati, Assam 781006<br><a href="https://www.google.com/maps/search/?api=1&query=Dwi+Academy+Of+Music+Hatigaon+Guwahati">Get directions</a></dd></div>
 <div><dt>Call</dt><dd><a href="tel:+917259672680">072596 72680</a></dd></div>
 <div><dt>Hours</dt><dd>Tue to Fri, 11 AM to 8 PM<br>Sat and Sun, 10 AM to 7 PM<br>Closed on Monday</dd></div>`;
 const f=q('[data-trial]');
